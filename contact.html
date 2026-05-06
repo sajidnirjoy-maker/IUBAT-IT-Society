@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — IUBAT IT Society</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo"><div class="logo-icon">IT</div><span>IUBAT IT Society</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="wings.html">Wings</a>
+        <a href="events.html">Events</a><a href="team.html">Team</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a>
+      </div>
+      <a href="contact.html" class="btn btn-primary nav-cta btn-sm">Join Us</a>
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html">🏠 Home</a><a href="about.html">ℹ️ About</a><a href="wings.html">🧩 Wings</a>
+    <a href="events.html">📅 Events</a><a href="team.html">👥 Team</a><a href="gallery.html">🖼 Gallery</a><a href="contact.html">📞 Contact</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label">Get In Touch</span>
+      <h1 class="page-hero-title"><span style="background:var(--gradient-main);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Contact</span> Us</h1>
+      <p class="page-hero-sub">Have a question, idea, or want to join? We'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Info -->
+        <div class="contact-info reveal">
+          <h3>Let's Start a Conversation</h3>
+          <p>Whether you're a student looking to join, a company interested in partnering, or just curious about us — reach out and we'll get back to you within 24 hours.</p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-item-icon">📍</div>
+              <div class="contact-item-text">
+                <h4>Address</h4>
+                <p>IUBAT Campus, Uttara Model Town<br>Dhaka 1230, Bangladesh</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">✉️</div>
+              <div class="contact-item-text">
+                <h4>Email</h4>
+                <p>itsociety@iubat.edu<br>support@iubatit.org</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">📞</div>
+              <div class="contact-item-text">
+                <h4>Phone</h4>
+                <p>+880 1700-000000<br>Mon–Fri, 9AM–5PM</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">🕐</div>
+              <div class="contact-item-text">
+                <h4>Office Hours</h4>
+                <p>Monday – Friday: 10AM – 4PM<br>ICT Building, Room 312</p>
+              </div>
+            </div>
+          </div>
+
+          <h4 style="margin-bottom:16px; font-size:0.95rem;">Follow Us</h4>
+          <div class="social-links">
+            <a href="#" class="social-link" title="Facebook">f</a>
+            <a href="#" class="social-link" title="LinkedIn">in</a>
+            <a href="#" class="social-link" title="GitHub">⌥</a>
+            <a href="#" class="social-link" title="YouTube">▶</a>
+            <a href="#" class="social-link" title="Instagram">◉</a>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form-wrap reveal reveal-delay-1">
+          <h3>Send Us a Message</h3>
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name"/>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email"/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <select id="subject" name="subject">
+                <option value="">— Select a subject —</option>
+                <option value="join">Joining the Society</option>
+                <option value="event">Event Enquiry</option>
+                <option value="partnership">Partnership / Sponsorship</option>
+                <option value="media">Media Collaboration</option>
+                <option value="general">General Enquiry</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" placeholder="Write your message here..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
+              Send Message ✉️
+            </button>
+            <div id="form-msg" class="form-msg"></div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Map Placeholder -->
+      <div class="map-placeholder reveal">
+        <span>🗺️</span>
+        <p style="font-weight:600;">IUBAT University — Uttara, Dhaka</p>
+        <p style="font-size:0.8rem;">4 Embankment Drive Road, Sector 10, Uttara Model Town, Dhaka 1230</p>
+        <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-outline btn-sm" style="margin-top:8px;">Open in Google Maps →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section highlights">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Common Questions</span>
+        <h2 class="section-title">Frequently <span>Asked Questions</span></h2>
+      </div>
+      <div style="max-width:740px; margin:0 auto; display:flex; flex-direction:column; gap:16px;">
+        <div class="card reveal">
+          <h4 style="margin-bottom:8px;">🤔 Who can join IUBAT IT Society?</h4>
+          <p style="color:var(--text-secondary); font-size:0.9rem;">Any currently enrolled IUBAT student, regardless of department or year, can join. We welcome everyone with a passion for technology and community.</p>
+        </div>
+        <div class="card reveal reveal-delay-1">
+          <h4 style="margin-bottom:8px;">💰 Is there a membership fee?</h4>
+          <p style="color:var(--text-secondary); font-size:0.9rem;">There's a nominal one-time registration fee per semester which covers events, merchandise, and operational costs. The fee is kept minimal to ensure accessibility.</p>
+        </div>
+        <div class="card reveal reveal-delay-2">
+          <h4 style="margin-bottom:8px;">🧩 How do I join a specific wing?</h4>
+          <p style="color:var(--text-secondary); font-size:0.9rem;">After becoming a general member, you can apply to join any wing during the annual wing recruitment drive, usually held at the start of each semester.</p>
+        </div>
+        <div class="card reveal reveal-delay-3">
+          <h4 style="margin-bottom:8px;">📅 When are the next elections?</h4>
+          <p style="color:var(--text-secondary); font-size:0.9rem;">Executive committee elections are held annually at the end of the academic year. Any member with at least one semester of membership can run for a position.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo"><div class="logo-icon">IT</div><span style="background:var(--gradient-main);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">IUBAT IT Society</span></div>
+          <p>Empowering future tech leaders at IUBAT University through innovation, collaboration, and community.</p>
+          <div class="social-links"><a href="#" class="social-link">f</a><a href="#" class="social-link">in</a><a href="#" class="social-link">⌥</a><a href="#" class="social-link">▶</a></div>
+        </div>
+        <div class="footer-col"><h4>Navigation</h4><a href="index.html">Home</a><a href="about.html">About</a><a href="wings.html">Wings</a><a href="events.html">Events</a></div>
+        <div class="footer-col"><h4>More</h4><a href="team.html">Team</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div>
+        <div class="footer-col"><h4>Contact</h4><a href="#">IUBAT Campus, Dhaka</a><a href="mailto:itsoiety@iubat.edu">itsoiety@iubat.edu</a></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 IUBAT IT Society. Made with <span class="heart">♥</span> in Bangladesh.</p>
+        <p>International University of Business Agriculture and Technology</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
